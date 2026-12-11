@@ -5,7 +5,7 @@
 </template>
 
 <script>
-import GuessGame from "./GuessGame";
+import GuessGame from "./GuessGame.vue";
 export default {
   name: "app",
   components: {
