@@ -122,7 +122,7 @@
 <script>
 import _gameHlpr from "./utils/gameHelper.js";
 import questions from "./utils/dummyData.js";
-import GameCompleteModal from "./GameCompleteModal";
+import GameCompleteModal from "./GameCompleteModal.vue";
 
 export default {
   name: "guessGame",
